@@ -327,6 +327,9 @@ objects in the application using the [django-fsm](https://github.com/viewflow/dj
 library. See the [ADR number 15](../architecture/decisions/0015-use-django-fs.md) for
 more information on the topic.
 
+For a detailed overview of the Domain model's state machine, including all states, transitions, 
+and the lazy creation mechanism, see the [Domain State Diagram](../architecture/diagrams/domain_state_diagram.md).
+
 ## Login Time Bug
 
 If you are seeing errors related to openid complaining about issuing a token from the future like this:
